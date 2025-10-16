@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Результат линейной регрессии</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #eee;
+      padding: 50px;
+    }
+    h1 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+    .result {
+      text-align: center;
+      max-width: 400px;
+    }
+    .result p {
+      font-size: 1.2em;
+      color: #0ff;
+    }
+    .result img {
+      margin-top: 20px;
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.4);
+    }
+    table {
+      border-collapse: collapse;
+      background: #222;
+      color: #0ff;
+      border-radius: 8px;
+      overflow: hidden;
+      max-height: 600px;
+      overflow-y: auto;
+    }
+    table th, table td {
+      padding: 10px;
+      border: 1px solid #0ff;
+    }
+    table th {
+      background: #333;
+      position: sticky;
+      top: 0;
+    }
+    table tr:hover {
+      background: #0a0a0a;
+    }
+    footer {
+      margin-top: 50px;
+      font-size: 0.9em;
+      color: #999;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>Результат линейной регрессии</h1>
+  <div class="container">
+    <!-- Левая часть: график и R² -->
+    <div class="result">
+      <img src="plot.png" alt="График линейной регрессии">
+    </div>
+
+    <!-- Правая часть: таблица -->
+    <table>
+      <thead>
+        <tr>
+          <th>YearsExperience</th>
+          <th>Age</th>
+          <th>Salary</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1.1</td><td>21</td><td>39343</td></tr>
+        <tr><td>1.3</td><td>21.5</td><td>46205</td></tr>
+        <tr><td>1.5</td><td>21.7</td><td>37731</td></tr>
+        <tr><td>2</td><td>22</td><td>43525</td></tr>
+        <tr><td>2.2</td><td>22.2</td><td>39891</td></tr>
+        <tr><td>2.9</td><td>23</td><td>56642</td></tr>
+        <tr><td>3</td><td>23</td><td>60150</td></tr>
+        <tr><td>3.2</td><td>23.3</td><td>54445</td></tr>
+        <tr><td>3.2</td><td>23.3</td><td>64445</td></tr>
+        <tr><td>3.7</td><td>23.6</td><td>57189</td></tr>
+        <tr><td>3.9</td><td>23.9</td><td>63218</td></tr>
+        <tr><td>4</td><td>24</td><td>55794</td></tr>
+        <tr><td>4</td><td>24</td><td>56957</td></tr>
+        <tr><td>4.1</td><td>24</td><td>57081</td></tr>
+        <tr><td>4.5</td><td>25</td><td>61111</td></tr>
+        <tr><td>4.9</td><td>25</td><td>67938</td></tr>
+        <tr><td>5.1</td><td>26</td><td>66029</td></tr>
+        <tr><td>5.3</td><td>27</td><td>83088</td></tr>
+        <tr><td>5.9</td><td>28</td><td>81363</td></tr>
+        <tr><td>6</td><td>29</td><td>93940</td></tr>
+        <tr><td>6.8</td><td>30</td><td>91738</td></tr>
+        <tr><td>7.1</td><td>30</td><td>98273</td></tr>
+        <tr><td>7.9</td><td>31</td><td>101302</td></tr>
+        <tr><td>8.2</td><td>32</td><td>113812</td></tr>
+        <tr><td>8.7</td><td>33</td><td>109431</td></tr>
+        <tr><td>9</td><td>34</td><td>105582</td></tr>
+        <tr><td>9.5</td><td>35</td><td>116969</td></tr>
+        <tr><td>9.6</td><td>36</td><td>112635</td></tr>
+        <tr><td>10.3</td><td>37</td><td>122391</td></tr>
+        <tr><td>10.5</td><td>38</td><td>121872</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <footer>
+    Создано автоматически Python-скриптом 🧠
+  </footer>
+</body>
+</html>
